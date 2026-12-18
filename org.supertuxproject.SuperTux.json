@@ -12,7 +12,9 @@
         "--share=ipc",
         "--socket=pulseaudio",
         "--share=network",
-        "--device=all"
+        "--device=dri",
+        "--device=input",
+        "--device-if=all:!has-input-device"
     ],
     "cleanup": [
         "/include",
